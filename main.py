@@ -14,9 +14,10 @@ def main():
             if event.type == pygame.QUIT:
                 return
         
+        player.update(dt)
+        
         screen.fill("black")
         player.draw(screen)
-        player.update(dt)
         pygame.display.flip() # updates the display
 
         # limit the framerate to 60 FPS
